@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "OctoFit backend",
+			"type": "shell",
+			"command": "PORT=8000 npm run dev --prefix octofit-tracker/backend",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
