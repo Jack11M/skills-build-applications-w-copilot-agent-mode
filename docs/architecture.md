@@ -40,7 +40,7 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 - Start with the data tier and run `npm run test:data --prefix octofit-tracker/backend`. A failure here means Mongoose validation or seed behavior is incomplete.
 - Next run `npm run test:api --prefix octofit-tracker/backend`. Failures mean Express routes or service behavior does not satisfy the API contract.
-- Add presentation behavior and run `npm test --prefix octofit-tracker/frontend`. Failures mean route components or their loading, empty, success, or error states do not match the frontend contract. Current result: 15 failures; all route success and state-rendering cases are pending.
+- Add presentation behavior and run `npm test --prefix octofit-tracker/frontend`. Failures mean route components or their loading, empty, success, or error states do not match the frontend contract.
 - Run `npm run build --prefix octofit-tracker/backend` to verify TypeScript and catch service or model type regressions after the backend tests pass.
 - Run `npm run build --prefix octofit-tracker/frontend` to verify TypeScript and the Vite production bundle after the presentation tests pass.
 - Implementation order: data models and seed -> data tests -> API services/routes -> API tests -> React API client/components -> frontend tests -> backend and frontend builds.
